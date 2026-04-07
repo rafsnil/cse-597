@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.32849364791288566,
+  "macro_f1": 0.20999987768829745,
+  "total_samples": 1000,
+  "valid_predictions": 551,
+  "invalid_predictions": 449,
+  "correct_predictions": 181,
+  "errors": 370
+}
